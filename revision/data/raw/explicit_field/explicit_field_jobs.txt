@@ -1,0 +1,227 @@
+# Commands of all the computations of Section 7.2, to be run from code/ (one JSON line is appended to each file).
+# Run times on one core: about 45 s for R = 4 to 7 min for R = 60 per field amplitude (DOP853, N = 512, 120 periods).
+
+# Validation for R = 20 and a = a_P, sudden start (tolerances, phase, initial velocity, N, window)
+python run_explicit.py 20 1.25383961 >> ../data/raw/explicit_field/out_val.jsonl
+python run_explicit.py 20 1.25383961 rtol=1e-11 atol=1e-13 >> ../data/raw/explicit_field/out_val.jsonl
+python run_explicit.py 20 1.25383961 phi=1.5707963267948966 >> ../data/raw/explicit_field/out_val.jsonl
+python run_explicit.py 20 1.25383961 correct=0 >> ../data/raw/explicit_field/out_val.jsonl
+python run_explicit.py 20 1.25383961 N=1024 >> ../data/raw/explicit_field/out_val.jsonl
+python run_explicit.py 20 1.25383961 periods=180 >> ../data/raw/explicit_field/out_val.jsonl
+
+# Switch-on during 20 periods with three phases of the field, and the control computation with Eq. (78)
+python run_explicit.py 20 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_ramp.jsonl
+python run_explicit.py 20 1.25383961 ramp=20 phi=1.5707963267948966 >> ../data/raw/explicit_field/out_ramp.jsonl
+python run_explicit.py 20 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ramp.jsonl
+python run_explicit.py 20 1.25383961 ramp=20 phi=0.7853981633974483 >> ../data/raw/explicit_field/out_ramp.jsonl
+
+# Scans for R = 5, 8, 10, 15, 20, 30, 40, 60 (Eq. (8) with ramp=20, Eq. (78) with averaged=1) and the fine grids
+python run_explicit.py 20 1.2505 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.251 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.2514 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.2517 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.252 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.2524 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.253 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 20 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R20.jsonl
+python run_explicit.py 10 1.2405 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2415 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2425 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2435 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2445 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2455 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2465 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2475 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2485 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2495 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2505 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R10.jsonl
+python run_explicit.py 10 1.2405 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2415 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2425 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2435 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2445 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2455 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2465 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2475 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2485 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2495 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.2505 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 10 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R10.jsonl
+python run_explicit.py 30 1.252 ramp=20 >> ../data/raw/explicit_field/out_exp_R30.jsonl
+python run_explicit.py 30 1.2524 ramp=20 >> ../data/raw/explicit_field/out_exp_R30.jsonl
+python run_explicit.py 30 1.2529 ramp=20 >> ../data/raw/explicit_field/out_exp_R30.jsonl
+python run_explicit.py 30 1.2534 ramp=20 >> ../data/raw/explicit_field/out_exp_R30.jsonl
+python run_explicit.py 30 1.2538 ramp=20 >> ../data/raw/explicit_field/out_exp_R30.jsonl
+python run_explicit.py 30 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R30.jsonl
+python run_explicit.py 5 1.2086 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2106 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2126 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2146 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2166 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2186 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2206 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2226 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2246 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2266 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2286 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2306 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2326 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R5.jsonl
+python run_explicit.py 5 1.2086 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2106 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2126 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2146 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2166 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2186 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2206 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2226 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2246 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2266 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2286 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2306 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.2326 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 5 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R5.jsonl
+python run_explicit.py 8 1.2349 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2359 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2369 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2379 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2389 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2399 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2409 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2419 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2429 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2439 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2449 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2459 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2469 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R8.jsonl
+python run_explicit.py 8 1.2349 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2359 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2369 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2379 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2389 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2399 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2409 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2419 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2429 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2439 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2449 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2459 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.2469 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 8 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R8.jsonl
+python run_explicit.py 15 1.2462 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2472 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2482 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2492 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2502 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2512 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2522 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2532 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2542 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R15.jsonl
+python run_explicit.py 15 1.2462 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2472 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2482 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2492 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2502 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2512 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2522 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2532 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.2542 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 15 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R15.jsonl
+python run_explicit.py 5 1.2206 ramp=20 N=1024 >> ../data/raw/explicit_field/out_fine.jsonl
+python run_explicit.py 10 1.2455 ramp=20 N=2048 >> ../data/raw/explicit_field/out_fine.jsonl
+python run_explicit.py 40 1.253 ramp=20 >> ../data/raw/explicit_field/out_exp_R40.jsonl
+python run_explicit.py 40 1.2532 ramp=20 >> ../data/raw/explicit_field/out_exp_R40.jsonl
+python run_explicit.py 40 1.2534 ramp=20 >> ../data/raw/explicit_field/out_exp_R40.jsonl
+python run_explicit.py 40 1.2536 ramp=20 >> ../data/raw/explicit_field/out_exp_R40.jsonl
+python run_explicit.py 40 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R40.jsonl
+python run_explicit.py 60 1.2533 ramp=20 >> ../data/raw/explicit_field/out_exp_R60.jsonl
+python run_explicit.py 60 1.2535 ramp=20 >> ../data/raw/explicit_field/out_exp_R60.jsonl
+python run_explicit.py 60 1.2537 ramp=20 >> ../data/raw/explicit_field/out_exp_R60.jsonl
+python run_explicit.py 60 1.2539 ramp=20 >> ../data/raw/explicit_field/out_exp_R60.jsonl
+python run_explicit.py 60 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R60.jsonl
+
+# Scans for R = 4, 6 and 7
+python run_explicit.py 6 1.223 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2246 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2262 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2278 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2294 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.231 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2326 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2342 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2358 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2374 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.239 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R6.jsonl
+python run_explicit.py 6 1.2246 averaged=1 >> ../data/raw/explicit_field/out_ctl_R6.jsonl
+python run_explicit.py 6 1.2278 averaged=1 >> ../data/raw/explicit_field/out_ctl_R6.jsonl
+python run_explicit.py 6 1.231 averaged=1 >> ../data/raw/explicit_field/out_ctl_R6.jsonl
+python run_explicit.py 6 1.2342 averaged=1 >> ../data/raw/explicit_field/out_ctl_R6.jsonl
+python run_explicit.py 6 1.2374 averaged=1 >> ../data/raw/explicit_field/out_ctl_R6.jsonl
+python run_explicit.py 6 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R6.jsonl
+python run_explicit.py 7 1.2311 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2323 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2335 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2347 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2359 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2371 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2383 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2395 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2407 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2419 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2431 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R7.jsonl
+python run_explicit.py 7 1.2323 averaged=1 >> ../data/raw/explicit_field/out_ctl_R7.jsonl
+python run_explicit.py 7 1.2347 averaged=1 >> ../data/raw/explicit_field/out_ctl_R7.jsonl
+python run_explicit.py 7 1.2371 averaged=1 >> ../data/raw/explicit_field/out_ctl_R7.jsonl
+python run_explicit.py 7 1.2395 averaged=1 >> ../data/raw/explicit_field/out_ctl_R7.jsonl
+python run_explicit.py 7 1.2419 averaged=1 >> ../data/raw/explicit_field/out_ctl_R7.jsonl
+python run_explicit.py 7 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R7.jsonl
+python run_explicit.py 4 1.1912 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.1932 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.1952 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.1972 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.1992 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2012 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2032 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2052 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2072 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2092 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2112 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2132 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.2152 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.25383961 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.jsonl
+python run_explicit.py 4 1.1932 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+python run_explicit.py 4 1.1972 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+python run_explicit.py 4 1.2012 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+python run_explicit.py 4 1.2052 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+python run_explicit.py 4 1.2092 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+python run_explicit.py 4 1.2132 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+python run_explicit.py 4 1.25383961 averaged=1 >> ../data/raw/explicit_field/out_ctl_R4.jsonl
+
+# Scan for R = 4.4
+python run_explicit.py 4.4 1.2038 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2058 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2078 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2098 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2118 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2138 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2158 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2178 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+python run_explicit.py 4.4 1.2198 ramp=20 >> ../data/raw/explicit_field/out_exp_R4.4.jsonl
+
+# Checks for R = 5 (tolerances, phase, switch-on during 40 periods, larger domain)
+python run_explicit.py 5 1.2206 ramp=20 rtol=1e-11 atol=1e-13 >> ../data/raw/explicit_field/out_check.jsonl
+python run_explicit.py 5 1.2206 ramp=20 phi=1.5707963267948966 >> ../data/raw/explicit_field/out_check.jsonl
+python run_explicit.py 5 1.2206 ramp=40 periods=160 >> ../data/raw/explicit_field/out_check.jsonl
+python run_explicit.py 5 1.2206 ramp=20 L=180 N=640 xs=60 W=28 >> ../data/raw/explicit_field/out_check.jsonl
+
+# Probe signals used for the spectra quoted for R = 5 and R = 6 (spectrum_probe.py)
+python run_explicit.py 5 1.2206 ramp=20 spp=256 dump=../data/raw/explicit_field/dump_R5_a1.2206.npz > ../data/raw/explicit_field/out_dump_R5.jsonl
+python run_explicit.py 6 1.2311 ramp=20 spp=256 dump=../data/raw/explicit_field/dump_R6_a1.2311.npz > ../data/raw/explicit_field/out_dump_R6.jsonl
+
+# Floquet analysis of the uniform oscillation
+python floquet_uniform.py > ../data/raw/explicit_field/floquet.txt

@@ -1,0 +1,248 @@
+{
+  "packets": [
+    {
+      "case": "R1 near-linear SG",
+      "L": 240.0,
+      "N": 2048,
+      "x_s": 60.0,
+      "W": 40.0,
+      "sigma_0": 1.0,
+      "center": -40.0,
+      "carrier": 2.0,
+      "kappa": 1.0,
+      "group_velocity": 0.8944271909999159,
+      "width_in_time": 8.94427190999916,
+      "t_end": 300.0,
+      "h": 0.1,
+      "postpassage_start": 165.46903033498444,
+      "residual_final": 4.043357121741976e-13,
+      "peak_postpassage_energy": 7.529561444389112e-10,
+      "absorbed": 0.9999999999959118,
+      "energy_defect": -3.6161074135065974e-12
+    },
+    {
+      "case": "Production linearized GSL",
+      "L": 140.0,
+      "N": 1024,
+      "x_s": 45.0,
+      "W": 22.0,
+      "sigma_0": 0.8,
+      "center": 0.0,
+      "carrier": 1.6489528064765973,
+      "kappa": 0.5712280163838334,
+      "group_velocity": 0.9090593428863096,
+      "width_in_time": 8.800305571470828,
+      "t_end": 300.0,
+      "h": 0.1,
+      "postpassage_start": 102.30355226834837,
+      "residual_final": 1.3583579998970802e-18,
+      "peak_postpassage_energy": 1.6356011885191415e-08,
+      "absorbed": 0.9999999999998324,
+      "energy_defect": -1.6764367671839864e-13
+    }
+  ],
+  "breathers": [
+    {
+      "case": "R1 SG",
+      "L": 160.0,
+      "N": 2048,
+      "x_s": 40.0,
+      "W": 30.0,
+      "sigma_0": 1.0,
+      "absorbed": 2.7705649541527892e-22,
+      "energy_defect": 3.8413716652030416e-14
+    },
+    {
+      "case": "Production absorber, SG",
+      "L": 140.0,
+      "N": 1024,
+      "x_s": 45.0,
+      "W": 22.0,
+      "sigma_0": 0.8,
+      "absorbed": 2.6740173093977043e-22,
+      "energy_defect": 1.4566126083082054e-13
+    }
+  ],
+  "scattering": [
+    {
+      "W": 22.0,
+      "sigma_0": 0.4,
+      "plateau": 3.0,
+      "harmonic": 3,
+      "reflected": 3.8684081953554956e-09,
+      "transmitted": 4.809284406262611e-06,
+      "refined_reflection": 3.868408246566172e-09,
+      "refined_transmission": 4.809284403904729e-06
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 0.4,
+      "plateau": 3.0,
+      "harmonic": 5,
+      "reflected": 1.078603694419581e-10,
+      "transmitted": 9.66366972346936e-06,
+      "refined_reflection": 1.078603752275348e-10,
+      "refined_transmission": 9.663669722990192e-06
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 0.4,
+      "plateau": 3.0,
+      "harmonic": 7,
+      "reflected": 1.3035453127606597e-11,
+      "transmitted": 1.1496978045011509e-05,
+      "refined_reflection": 1.303545985640319e-11,
+      "refined_transmission": 1.1496978063299284e-05
+    },
+    {
+      "W": 16.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 3,
+      "reflected": 5.6261237372231305e-08,
+      "transmitted": 6.157254791932758e-09,
+      "refined_reflection": 5.6261237347770284e-08,
+      "refined_transmission": 6.157254774238741e-09
+    },
+    {
+      "W": 16.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 5,
+      "reflected": 1.5816381095302224e-09,
+      "transmitted": 1.449767933959907e-08,
+      "refined_reflection": 1.581638110086453e-09,
+      "refined_transmission": 1.44976793856448e-08
+    },
+    {
+      "W": 16.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 7,
+      "reflected": 1.843839005054923e-10,
+      "transmitted": 1.81176782118101e-08,
+      "refined_reflection": 1.8438391755441602e-10,
+      "refined_transmission": 1.811767839168852e-08
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 3,
+      "reflected": 1.5700715668222123e-08,
+      "transmitted": 3.4895205455482657e-11,
+      "refined_reflection": 1.57007156707117e-08,
+      "refined_transmission": 3.4895205406797804e-11
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 5,
+      "reflected": 4.410985554679128e-10,
+      "transmitted": 1.0504032145196463e-10,
+      "refined_reflection": 4.4109855568826104e-10,
+      "refined_transmission": 1.0504032156781306e-10
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 7,
+      "reflected": 5.150486361207704e-11,
+      "transmitted": 1.3984963650609532e-10,
+      "refined_reflection": 5.1504864012989967e-11,
+      "refined_transmission": 1.3984963722216565e-10
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 1.2,
+      "plateau": 3.0,
+      "harmonic": 3,
+      "reflected": 3.532909723462414e-08,
+      "transmitted": 4.921492420093485e-16,
+      "refined_reflection": 3.5329097234559966e-08,
+      "refined_transmission": 4.92149249544053e-16
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 1.2,
+      "plateau": 3.0,
+      "harmonic": 5,
+      "reflected": 9.926878333706903e-10,
+      "transmitted": 1.4219277293047006e-15,
+      "refined_reflection": 9.926878334076105e-10,
+      "refined_transmission": 1.421927804426742e-15
+    },
+    {
+      "W": 22.0,
+      "sigma_0": 1.2,
+      "plateau": 3.0,
+      "harmonic": 7,
+      "reflected": 1.1586907618623728e-10,
+      "transmitted": 1.897027247158369e-15,
+      "refined_reflection": 1.1586907619623006e-10,
+      "refined_transmission": 1.8970272748532203e-15
+    },
+    {
+      "W": 28.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 3,
+      "reflected": 5.976034004019463e-09,
+      "transmitted": 1.9778217453026028e-13,
+      "refined_reflection": 5.9760340040830885e-09,
+      "refined_transmission": 1.9778217397889424e-13
+    },
+    {
+      "W": 28.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 5,
+      "reflected": 1.6807358374546388e-10,
+      "transmitted": 7.610582849968889e-13,
+      "refined_reflection": 1.6807358373194741e-10,
+      "refined_transmission": 7.610582855324656e-13
+    },
+    {
+      "W": 28.0,
+      "sigma_0": 0.8,
+      "plateau": 3.0,
+      "harmonic": 7,
+      "reflected": 1.9622420968590854e-11,
+      "transmitted": 1.0794963797829695e-12,
+      "refined_reflection": 1.962242097151733e-11,
+      "refined_transmission": 1.079496384385552e-12
+    },
+    {
+      "W": 28.0,
+      "sigma_0": 0.8,
+      "plateau": 2.0,
+      "harmonic": 3,
+      "reflected": 5.976032939592943e-09,
+      "transmitted": 1.0871022860640605e-12,
+      "refined_reflection": 5.9760329396484275e-09,
+      "refined_transmission": 1.0871022866926497e-12
+    },
+    {
+      "W": 28.0,
+      "sigma_0": 0.8,
+      "plateau": 2.0,
+      "harmonic": 5,
+      "reflected": 1.680735059627578e-10,
+      "transmitted": 3.909926514386797e-12,
+      "refined_reflection": 1.6807350598881643e-10,
+      "refined_transmission": 3.909926517003039e-12
+    },
+    {
+      "W": 28.0,
+      "sigma_0": 0.8,
+      "plateau": 2.0,
+      "harmonic": 7,
+      "reflected": 1.962244017230401e-11,
+      "transmitted": 5.446698390823083e-12,
+      "refined_reflection": 1.9622440193530733e-11,
+      "refined_transmission": 5.446698388495997e-12
+    }
+  ]
+}

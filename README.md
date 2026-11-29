@@ -11,6 +11,12 @@ with `b` the miniband ratio and `a` the dimensionless HF amplitude. This reposit
 everything needed to reproduce the study of the radiation of its quasi-breathers and of its
 cancellation at the zeros of J_0(2a).
 
+## Revised manuscript (release v1.1.0)
+
+[`revision/`](revision/) contains the code, numerical data and figure scripts added in the two manuscript revisions. The raw files include the phase-resolved radiation scans, finite-frequency controls and direct integrations, probe snapshots, Floquet calculations, absorbing-layer tests and accepted-step DOP853 checks. Rendered figures from the revised manuscript are in [`revision/figures/rendered/`](revision/figures/rendered/). The full workflow and input paths are given in [`revision/README.md`](revision/README.md).
+
+The top-level reproduction workflow covers the original experiments. Use the instructions in `revision/` for the additional calculations and the final Figure 11.
+
 ## Layout
 
     *.py                 library modules and experiment scripts (see below)
